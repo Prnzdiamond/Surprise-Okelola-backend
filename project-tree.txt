@@ -1,0 +1,306 @@
+
+```
+Surprise-Okelola-backend
+├─ .dockerignore
+├─ .editorconfig
+├─ app
+│  ├─ Filament
+│  │  └─ Resources
+│  │     ├─ OwnerProfileResource
+│  │     │  └─ Pages
+│  │     │     ├─ CreateOwnerProfile.php
+│  │     │     ├─ EditOwnerProfile.php
+│  │     │     └─ ListOwnerProfiles.php
+│  │     ├─ OwnerProfileResource.php
+│  │     ├─ ProjectResource
+│  │     │  ├─ Pages
+│  │     │  │  ├─ CreateProject.php
+│  │     │  │  ├─ EditProject.php
+│  │     │  │  └─ ListProjects.php
+│  │     │  └─ RelationManagers
+│  │     │     └─ ImagesRelationManager.php
+│  │     └─ ProjectResource.php
+│  ├─ Http
+│  │  ├─ Controllers
+│  │  │  ├─ ContactController.php
+│  │  │  ├─ Controller.php
+│  │  │  ├─ OwnerController.php
+│  │  │  └─ ProjectController.php
+│  │  ├─ Middleware
+│  │  │  └─ ValidateOrigin.php
+│  │  └─ Resources
+│  │     ├─ OwnerResource.php
+│  │     └─ ProjectResource.php
+│  ├─ logging
+│  │  └─ CustomizeFormatter.php
+│  ├─ Models
+│  │  ├─ Project.php
+│  │  ├─ ProjectImage.php
+│  │  └─ User.php
+│  └─ Providers
+│     ├─ AppServiceProvider.php
+│     └─ Filament
+│        └─ AdminPanelProvider.php
+├─ artisan
+├─ bootstrap
+│  ├─ app.php
+│  ├─ cache
+│  │  ├─ blade-icons.php
+│  │  ├─ events.php
+│  │  ├─ filament
+│  │  │  └─ panels
+│  │  │     └─ admin.php
+│  │  ├─ packages.php
+│  │  └─ services.php
+│  └─ providers.php
+├─ composer.json
+├─ composer.lock
+├─ config
+│  ├─ app.php
+│  ├─ auth.php
+│  ├─ cache.php
+│  ├─ cloudinary.php
+│  ├─ database.php
+│  ├─ filesystems.php
+│  ├─ livewire.php
+│  ├─ logging.php
+│  ├─ mail.php
+│  ├─ queue.php
+│  ├─ sanctum.php
+│  ├─ services.php
+│  └─ session.php
+├─ database
+│  ├─ factories
+│  │  └─ UserFactory.php
+│  ├─ migrations
+│  │  ├─ 0001_01_01_000000_create_users_table.php
+│  │  ├─ 0001_01_01_000001_create_cache_table.php
+│  │  ├─ 0001_01_01_000002_create_jobs_table.php
+│  │  ├─ 2025_02_02_000000_update_projects_table_for_social_media.php
+│  │  ├─ 2025_06_25_054317_create_projects_table.php
+│  │  ├─ 2025_06_25_054408_create_project_images_table.php
+│  │  ├─ 2025_06_25_143518_add_is_owner_column_to_users.php
+│  │  ├─ 2025_06_25_183858_create_personal_access_tokens_table.php
+│  │  ├─ 2025_06_27_112139_add_profile_fields_to_users_table.php
+│  │  ├─ 2025_06_28_015942_add_more_fields_to_user_table.php
+│  │  ├─ 2025_06_28_015958_add_more_fields_to_projects_table.php
+│  │  └─ 2025_06_29_192502_add_indexes_to_projects_users_and_project_images.php
+│  └─ seeders
+│     ├─ DatabaseSeeder.php
+│     ├─ OwnerSeeder.php
+│     └─ ProjectSeeder.php
+├─ docker-compose.yml
+├─ Dockerfile
+├─ nginx-render.conf
+├─ nginx.conf
+├─ package-lock.json
+├─ package.json
+├─ php-fpm-entrypoint.sh
+├─ phpunit.xml
+├─ public
+│  ├─ .htaccess
+│  ├─ css
+│  │  └─ filament
+│  │     ├─ filament
+│  │     │  └─ app.css
+│  │     ├─ forms
+│  │     │  └─ forms.css
+│  │     └─ support
+│  │        └─ support.css
+│  ├─ favicon.ico
+│  ├─ index.php
+│  ├─ js
+│  │  └─ filament
+│  │     ├─ filament
+│  │     │  ├─ app.js
+│  │     │  └─ echo.js
+│  │     ├─ forms
+│  │     │  └─ components
+│  │     │     ├─ color-picker.js
+│  │     │     ├─ date-time-picker.js
+│  │     │     ├─ file-upload.js
+│  │     │     ├─ key-value.js
+│  │     │     ├─ markdown-editor.js
+│  │     │     ├─ rich-editor.js
+│  │     │     ├─ select.js
+│  │     │     ├─ tags-input.js
+│  │     │     └─ textarea.js
+│  │     ├─ notifications
+│  │     │  └─ notifications.js
+│  │     ├─ support
+│  │     │  └─ support.js
+│  │     ├─ tables
+│  │     │  └─ components
+│  │     │     └─ table.js
+│  │     └─ widgets
+│  │        └─ components
+│  │           ├─ chart.js
+│  │           └─ stats-overview
+│  │              └─ stat
+│  │                 └─ chart.js
+│  └─ robots.txt
+├─ README.md
+├─ render.yaml
+├─ resources
+│  ├─ css
+│  │  └─ app.css
+│  ├─ js
+│  │  ├─ app.js
+│  │  └─ bootstrap.js
+│  └─ views
+│     └─ welcome.blade.php
+├─ routes
+│  ├─ api.php
+│  ├─ console.php
+│  └─ web.php
+├─ scripts
+│  ├─ php-fpm-entrypoint
+│  └─ render-entrypoint
+├─ storage
+│  ├─ app
+│  │  ├─ private
+│  │  └─ public
+│  ├─ framework
+│  │  ├─ cache
+│  │  │  └─ data
+│  │  ├─ sessions
+│  │  ├─ testing
+│  │  └─ views
+│  │     ├─ 0045de84feadd350d44bbfc364cbd2fb.php
+│  │     ├─ 022dd0d33b748a1337ce23f2a8691a28.php
+│  │     ├─ 033380b65dc5c48c89d5ce62dfceed99.php
+│  │     ├─ 0339f6b822f2361f91ba8ef6634948d9.php
+│  │     ├─ 033cea38d20e8dd5465bcbc7d9bc88ce.php
+│  │     ├─ 05e0afc99c2622e4533e5107f360d493.php
+│  │     ├─ 082a93bc66c1a28a36ab102f2657d5bb.php
+│  │     ├─ 08b4c48a08883abf3687003667db28ae.php
+│  │     ├─ 135fe8f164502e17d8f0793834423f10.php
+│  │     ├─ 161689597afab3ac6df00d4862a25f4c.php
+│  │     ├─ 168afb329ae105a78db36b3ba83c60a6.php
+│  │     ├─ 1ba8d7be480da5ba200cd9765dae136b.php
+│  │     ├─ 1bee9bcfd8a26ad3181f64751c22b2c3.php
+│  │     ├─ 1ce11d53d9aa19e39248c39c703679fe.php
+│  │     ├─ 1d99a7e4df9cb78eeaf464df03e7012b.blade.php
+│  │     ├─ 211a9e37631e4434690024921952bbb7.php
+│  │     ├─ 234d803a3e75aa294e1867d194e84ac4.php
+│  │     ├─ 2473733e216512d83239401501a39936.php
+│  │     ├─ 252205074a67a18a527f5ff433918d6b.php
+│  │     ├─ 2874126bcdfae23536b6b594f8e583ec.php
+│  │     ├─ 294bfb8ff10ab61351584a19d4eff568.php
+│  │     ├─ 2c577fa90a2630c4d40b0c54b50a4912.php
+│  │     ├─ 304d6e272eaa623ed10a3a49eaa7ba3e.php
+│  │     ├─ 32aff03709cd085c6e11bfeca69d4842.php
+│  │     ├─ 3328b30f9766a4e5d628ad7ac3ef8d08.php
+│  │     ├─ 3dff0ba789e3132a1c36d05004f750c4.php
+│  │     ├─ 3e22ad18926b4a891fa0a40e0a337541.php
+│  │     ├─ 3fff65592b9bf01df2ac60f1af667b4c.php
+│  │     ├─ 4096dba70637a718c0d37dcf093831ff.php
+│  │     ├─ 45e80fe206fa41f1bfe90fc4eeab959c.php
+│  │     ├─ 4943bc92ebba41e8b0e508149542e0ad.blade.php
+│  │     ├─ 4a48bf0d9ccdd031721f44cf5e19a28c.php
+│  │     ├─ 4c5b107e2cea4ee2e1ab5ae87889d8f9.php
+│  │     ├─ 4e08262e37252af4d0ec53b8f597c6de.blade.php
+│  │     ├─ 4ed5c746405e03577be5fd8fd98e2d9b.php
+│  │     ├─ 4f84aa380af3309d8e9664027c6fc0a1.php
+│  │     ├─ 4f89e96ebfc911493582770b0b00cd9c.php
+│  │     ├─ 528c38fdb16794271b94c28d80f5c990.php
+│  │     ├─ 557f112bcfd40ff4ed71d8a0603209da.blade.php
+│  │     ├─ 571a790b510f2ce5ccaebaa2191d32d0.php
+│  │     ├─ 5757ce38eae7bfdf381361eed76a7783.php
+│  │     ├─ 5bade431f585264ef1bc23b129d3e45b.php
+│  │     ├─ 5dbdfc7203b3c2a851e29a56935eb81a.php
+│  │     ├─ 5fe3c70869d3f1d0d89f25b01e8a5203.php
+│  │     ├─ 625956f8c21a7878696da468384b94f2.php
+│  │     ├─ 626d3dbe4014014af28cbf03ca3cf57a.php
+│  │     ├─ 66f67c4a7e3e796c02086499039ff0a2.php
+│  │     ├─ 685ac50a9e003d5201c6b7636efab6a0.php
+│  │     ├─ 6903a6873c5eb4e28ed8a419690d8611.php
+│  │     ├─ 6a878420db33c8f38b7163ddd95f8953.php
+│  │     ├─ 70380199bfe5e989ece5c8d4d7a3f43f.php
+│  │     ├─ 744dbe44104da8ceac2577442409479f.php
+│  │     ├─ 772b6eeebd91231ada81349962413abd.php
+│  │     ├─ 787e2e0af1dede832a31091d14e3f2d9.php
+│  │     ├─ 789604e4a43788fa2322e220530345ce.php
+│  │     ├─ 7983016ba3f702f06bf35b586ad14fcd.php
+│  │     ├─ 7a8d22c8c2f085eac762d535f35dac6e.php
+│  │     ├─ 7bf50b49f20ae04d3a368066948fca07.php
+│  │     ├─ 7efa8d8730e6e64b895c482f47ff6151.blade.php
+│  │     ├─ 818f2e7b6d9255ec9f2f68c8d0ca8f2f.php
+│  │     ├─ 82a76ba7720f0f46e60c48f791e99f3b.php
+│  │     ├─ 85bf56f6d80fd60231d76ede995c6c83.php
+│  │     ├─ 86112b54194a33360462a4520d54f7bd.php
+│  │     ├─ 884d3416ba71745f64da4c2f0e691b0f.blade.php
+│  │     ├─ 89db5a1c81c0736b34b23bca4ca1f859.php
+│  │     ├─ 8df388531a936d36498dd71e781057e8.php
+│  │     ├─ 91db634d5bea4b4a21bb97b1d7c53905.php
+│  │     ├─ 92b7ff00903542d3ef85f255f7ca00a7.php
+│  │     ├─ 9a3cf57a58264652962edc702edfdcfa.php
+│  │     ├─ 9acc8bd1c7bfbc0566f6e7ce6a92f873.blade.php
+│  │     ├─ 9b0aa906eb507785d5e713f2ff316d37.blade.php
+│  │     ├─ 9b33b569c74b0b6872d11feecca4369c.php
+│  │     ├─ 9cccbf0fd1c9f9b09c3250d5b9b837e5.php
+│  │     ├─ 9fc80a6c4272ac92b7a3a5dbc298acc1.php
+│  │     ├─ a30a7d4cd8f8fba821697aa0793902e9.php
+│  │     ├─ a938285406da34f75a0ac6a9a99566b9.php
+│  │     ├─ ac7c35fb7b0d77d1a77f56d444b05110.php
+│  │     ├─ ae077da18078c8ddfcc57c78941a4e28.php
+│  │     ├─ afabc79684a1d6e8e52f23e48e5f4500.php
+│  │     ├─ b28c0c50c7248204122535cbd317144f.php
+│  │     ├─ b3ecca1ff40e5682e945502e1c847056.blade.php
+│  │     ├─ b3fea7b79a291f72028b3ade68edbac3.blade.php
+│  │     ├─ b41f930e6fbd2593cfd510798172c7f1.php
+│  │     ├─ b45600fa1e652830d32e3bfe41eeceb6.php
+│  │     ├─ b6e078934f00e1afda4900b6a57c1c10.php
+│  │     ├─ b845136c86dc69774f459bc1041fecc5.php
+│  │     ├─ b906b60c29d379cb53086065978fc583.php
+│  │     ├─ b97ed2dd723fc2ad7c481f5ccc7365e6.php
+│  │     ├─ b9da95267fc73807e80c43e1a20e6564.php
+│  │     ├─ b9e67d02c346c7ce734d0271fa3fdc36.php
+│  │     ├─ bb4a39030876433d558b546aa6127e93.php
+│  │     ├─ bd31e88145d24c6980a842fbcee446e7.blade.php
+│  │     ├─ bda5be95a5ecc9aec892944f2e59d99d.php
+│  │     ├─ c4440d6887edc092514756b1781ad06b.php
+│  │     ├─ c5c4d6e358e2d7bf81028ea124abe68a.php
+│  │     ├─ c69fc112d3be568340c65b203757c22a.php
+│  │     ├─ c79b88c16afe236d8d4bd126209e0ebb.php
+│  │     ├─ c9f539bd3e35c400eda0b1f1b2268b3c.php
+│  │     ├─ cb62b9b927459d32688cf235dcd54b1d.php
+│  │     ├─ ce3587e06013cd0b26149d47b0d577cf.php
+│  │     ├─ ce822d6cc87ab73f033f265229f1c129.php
+│  │     ├─ ce8fddadd905ae39da2b8542459cb0e3.php
+│  │     ├─ d1d3a87cbb3cbfc0a542ab10e87b41ba.php
+│  │     ├─ d65865aff1a7c127435ccb73dfdbbc08.php
+│  │     ├─ d88d8925c5027fb434d054fafffe5c83.php
+│  │     ├─ d9a295f8cab8d81c4c4816f58dfabeb9.php
+│  │     ├─ dcd4f02d9690b7e645f0e12c0af62f9a.php
+│  │     ├─ dd77345c6f30fb3d2c1fac244a3c64db.php
+│  │     ├─ de919f9fc6b4795dbc5b5538d9cff339.php
+│  │     ├─ df5d8c26b1fd4ecd22aeee145299adc3.blade.php
+│  │     ├─ df99cc8a09fc17798ccfd34dd3ef1747.blade.php
+│  │     ├─ e1c76222d3c234515b42d38b77630c5d.php
+│  │     ├─ e4c58a07294e45f1c048396e813133f1.php
+│  │     ├─ e5700e12110eb588a6b05a4dfb0f06d1.php
+│  │     ├─ e6d7cbacbf649387c6ece2556606659d.php
+│  │     ├─ e801392c854b51b00cb39a43e67e9951.php
+│  │     ├─ e85c878920c61c3a168d8d5c6e09f27b.php
+│  │     ├─ e9782481a0bb4ef24ef7a43a6cda6ccf.php
+│  │     ├─ ee6b91407e6a7535e7899ce86e6519e1.php
+│  │     ├─ ef316fae963f69991d2fef0c0ad2e8d7.php
+│  │     ├─ f15cd8c4833603ac9590600579c0eb3a.php
+│  │     ├─ f177ff4680353d4e12154fcd3e70352e.php
+│  │     ├─ f1bb5816c6277b684438fae4e6158414.php
+│  │     ├─ f3dd54d2efc4414fbb460a69b3a05543.php
+│  │     ├─ f5f90e0f6e1ee69765ae321909bf8e64.php
+│  │     ├─ f893e7bb5055eef62e6ddd9533f54d1e.php
+│  │     └─ fd6b3bb10bccfb7ed6df41a2afb3aa42.php
+│  └─ logs
+├─ supervisord.conf
+├─ tests
+│  ├─ Feature
+│  │  └─ ExampleTest.php
+│  ├─ TestCase.php
+│  └─ Unit
+│     └─ ExampleTest.php
+└─ vite.config.js
+
+```
