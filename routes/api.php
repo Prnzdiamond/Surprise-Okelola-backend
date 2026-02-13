@@ -4,7 +4,7 @@ use App\Http\Controllers\OwnerController;
 use App\Http\Controllers\ContactController;
 use App\Http\Controllers\ProjectController;
 
-Route::group(["middleware" => "validate.origin"], function () {
+// Route::group(["middleware" => "validate.origin"], function () {
 
     Route::get('owner', [OwnerController::class, 'show']);
 
@@ -13,4 +13,4 @@ Route::group(["middleware" => "validate.origin"], function () {
     // routes/api.php
     // routes/api.php
     Route::post('/contact', [ContactController::class, 'send']);
-});
+// });

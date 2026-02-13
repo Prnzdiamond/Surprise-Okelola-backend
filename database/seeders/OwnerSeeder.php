@@ -24,7 +24,7 @@ class OwnerSeeder extends Seeder
             'avatar' => 'https://res.cloudinary.com/your-cloud/image/upload/v1/surprise-avatar.jpg',
             'headline' => 'Social Media Manager | Digital Strategist | Video Creator',
             'bio' => "I'm Surprise Okelola, a passionate social media manager and digital strategist dedicated to helping brands build meaningful online presence. With expertise in content creation, social media strategy, and video production, I transform ideas into engaging digital experiences that drive results. My approach combines creative storytelling with data-driven strategies to maximize brand visibility and engagement across all social platforms.",
-            'tech_stack' => json_encode([
+            'tech_stack' => [
                 ['technology' => 'TikTok', 'level' => 'Expert'],
                 ['technology' => 'Instagram', 'level' => 'Expert'],
                 ['technology' => 'YouTube', 'level' => 'Expert'],
@@ -35,8 +35,8 @@ class OwnerSeeder extends Seeder
                 ['technology' => 'Canva', 'level' => 'Expert'],
                 ['technology' => 'Analytics & Insights', 'level' => 'Advanced'],
                 ['technology' => 'Copywriting', 'level' => 'Advanced'],
-            ]),
-            'expertise' => json_encode([
+            ],
+            'expertise' => [
                 'Social Media Management',
                 'Digital Strategy',
                 'Content Creation',
@@ -47,8 +47,8 @@ class OwnerSeeder extends Seeder
                 'Campaign Management',
                 'Analytics & Reporting',
                 'Growth Hacking'
-            ]),
-            'professional_journey' => json_encode([
+            ],
+            'professional_journey' => [
                 [
                     'position' => 'Freelance Social Media Manager & Digital Strategist',
                     'company' => 'Self-Employed',
@@ -70,8 +70,8 @@ class OwnerSeeder extends Seeder
                     'description' => 'Coordinated social media campaigns for 10+ clients, managed community engagement, created content calendars, and tracked performance metrics to optimize strategy.',
                     'is_current' => false
                 ]
-            ]),
-            'hobbies' => json_encode([
+            ],
+            'hobbies' => [
                 'Creating trending content',
                 'Experimenting with video effects',
                 'Exploring new social media platforms',
@@ -79,13 +79,13 @@ class OwnerSeeder extends Seeder
                 'Graphic Design',
                 'Networking with creators',
                 'Reading digital marketing blogs'
-            ]),
-            'languages' => json_encode([
+            ],
+            'languages' => [
                 'English (Fluent)',
                 'Yoruba (Native)',
                 'French (Basic)'
-            ]),
-            'contact_info' => json_encode([
+            ],
+            'contact_info' => [
                 'email' => 'surprise@okelola.com',
                 'phone' => '+1 (555) 123-4567',
                 'location' => 'Lagos, Nigeria',
@@ -93,14 +93,14 @@ class OwnerSeeder extends Seeder
                 'tiktok' => '@surpriseokelola',
                 'youtube' => '@SurpriseOkelola',
                 'linkedin' => 'linkedin.com/in/surprise-okelola',
-            ]),
-            'urls' => json_encode([
+            ],
+            'urls' => [
                 'portfolio' => 'https://surprise-okelola.com',
                 'instagram' => 'https://instagram.com/surprise.okelola',
                 'tiktok' => 'https://tiktok.com/@surpriseokelola',
                 'youtube' => 'https://youtube.com/@SurpriseOkelola',
                 'linkedin' => 'https://linkedin.com/in/surprise-okelola',
-            ])
+            ]
         ]);
     }
 }
